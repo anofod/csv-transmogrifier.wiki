@@ -21,3 +21,9 @@ possible workflow format:
     }
 ]
 ```
+
+components:
+* jquery 2
+* jquery ui
+* bootstrap 4
+* papa parse <http://papaparse.com/>

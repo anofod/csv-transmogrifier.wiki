@@ -27,3 +27,5 @@ components:
 * jquery ui
 * bootstrap 4
 * papa parse <http://papaparse.com/>
+
+note: anofod = *absolutely no outside food or drinks*

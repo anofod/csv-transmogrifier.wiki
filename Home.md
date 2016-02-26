@@ -31,7 +31,7 @@ components:
 note: anofod = *absolutely no outside food or drinks*
 
 
-Sample data:
+**Sample Data**:
 
 FirstName,LastName,Title,ReportsTo.Email,Birthdate,Description
 Tom,Jones,Senior Director,buyer@salesforcesample.com,1940-06-07Z,"Self-described as ""the top"" branding guru on the West Coast"
